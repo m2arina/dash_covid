@@ -13,7 +13,6 @@ Original file is located at
 #vamos fazer os imports necessários para construção do dash
 import pandas as pd
 import plotly.express as px
-import streamlit as st
 
 #configurando minha página para aparecer no topo a palavra DashCovid e usar toda a tela
 st.set_page_config(page_title='DashCovid', layout='wide')
@@ -21,7 +20,7 @@ st.set_page_config(page_title='DashCovid', layout='wide')
 #vamos dar um titulo para nosso dashboard
 st.title('DASHCOVID: Um dashboard sobre dados de Covid-19 - Ano 2020')
 
-df = pd.read_csv('/content/WHO_time_series.csv')
+df = pd.read_csv('WHO_time_series.csv')
 
 df.head()
 
